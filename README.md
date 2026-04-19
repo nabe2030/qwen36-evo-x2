@@ -331,7 +331,6 @@ bartowski Q4_K_M is fastest or tied across all three tasks. Qwen 3.5 → 3.6 sho
 | **JCQ Thinking ON** | **◎ 96.87%** | (not tested) | (not tested) |
 | RAG / long prompt (pp) | ○ | ○ | ◎ |
 | Model size | ◎ 19.91 GiB | △ 20.60 GiB | ○ 20.21 GiB |
-| Co-hosting with FLUX.2 | ◎ | ○ | ○ |
 
 **Pick bartowski Q4_K_M for chat and VLM.** Switch to MXFP4_MOE only for pp-heavy batch workloads (RAG, long-document summarization). Thinking ON doesn't regress, so even reasoning-heavy use is safe.
 
@@ -351,7 +350,7 @@ Previously I concluded that Gemma 4 dominated Qwen 3.5 on EVO-X2 across pp, VLM,
 | VLM JSON parse rate | 100% | 100% |
 | Size | **15.6 GiB** | 19.91 GiB |
 
-Gemma 4 keeps its speed advantage: 2.2× faster pp, 1.5× faster VLM captioning, smaller model. Easy to co-host.
+Gemma 4 keeps its speed advantage: 2.2× faster pp, 1.5× faster VLM captioning, smaller model.
 
 But **Qwen 3.6 beats Gemma 4 by 1.07 pt on Thinking ON**. Previously I noted Gemma 4's Thinking regression was unusually small (−0.71 pt). Qwen 3.6 improves (+0.89 pt) and ends up above.
 
